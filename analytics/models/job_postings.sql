@@ -9,4 +9,4 @@ select
 	search_date,
 	search_term
 FROM '../data/raw/raw_job_postings_*.parquet'
-WHERE error IS NULL;
+WHERE error IS NULL
