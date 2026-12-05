@@ -14,7 +14,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/17/6a/e92066c6293a06835
 [[package]]
 name = "dbt-duckdb-pipeline"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "dbt" },
 ]
